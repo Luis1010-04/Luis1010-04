@@ -1,116 +1,121 @@
 <div align="center">
-   <img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true" alt="" />
 </div>
-
+ 
 <h3 align="center">
-   Hi, I'm Luis Angel Gonzalez Yudho
-   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+  Hola, soy Luis Angel González Yudho
 </h3>
-
+ 
+<h4 align="center">Backend Developer Junior · PHP / Laravel</h4>
+<p align="center">También: Full Stack · IoT · Integración de IA</p>
+ 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Computer%20Systems%20Engineer;Fullstack%20%26%20IoT%20Developer;AI%20%26%20Automation%20Developer;Always%20learning%20new%20things;Feel%20free%20to%20look%20around%20%F0%9F%91%80&;ACfont=Fira%20Code&center=true&width=440&height=45"></a>
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Backend%20Developer%20Junior;PHP%20%26%20Laravel;APIs%20REST%20e%20IoT;Integraci%C3%B3n%20de%20IA&font=Fira%20Code&center=true&width=440&height=45" alt="Backend Developer Junior, PHP y Laravel, APIs REST, IoT e integración de IA">
 </p>
-
-<p align="center">
-   <a href="https://github.com/Luis1010-04/" align="center" ><img align="center" alt="Visitas" src="https://visitor-badge.laobi.icu/badge?page_id=Luis1010-04.Luis1010-04"></a>
-</p>
-
+ 
+Egresado de Ingeniería en Sistemas Computacionales. Desarrollo APIs REST con **PHP y Laravel**, y he trabajado en proyectos de IoT e integración de modelos de lenguaje.
+ 
+<img src="https://api.iconify.design/octicon/location-24.svg?color=%232f81f7" width="16" height="16" alt=""> Hidalgo, México · Disponibilidad para reubicación · Español nativo, inglés B1
+ 
 ---
-
-- 👨‍💻 As a **Computer Systems Engineer**, I focus on developing scalable web architectures, IoT perimetral systems, automated workflows, and smart applications.
-- 💬 Ask me about my experience with **Laravel , Flutter, React, n8n, Docker, InfluxDB, and AI Integrations**.
-- 🌱 I’m constantly exploring cloud infrastructure, workflow automation, database polyglot persistence, and microservices.
-
-## 🛠 &nbsp;Tech Stack
-
-#### 🧱 Frameworks
-![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-#### 🗄️ Bases de Datos
-![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### 🖥️ Tecnologías
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Chart.js](https://img.shields.io/badge/chart.js-%23F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-%23FCA121.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![n8n](https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-#### 🌐 Protocolos
-![JSON](https://img.shields.io/badge/json-%23000000.svg?style=for-the-badge&logo=json&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-3C525C?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white)
+ 
+## <img src="https://api.iconify.design/octicon/rocket-24.svg?color=%232f81f7" width="22" height="22" alt=""> Proyectos destacados
+ 
+### [GestorDep](https://github.com/Luis1010-04/GestorDep)
+API para el seguimiento académico y deportivo de futbolistas (Fase 1, MVP). Proyecto de mis prácticas profesionales.
+ 
+- Entorno reproducible con Docker Compose, con cola de trabajos y tareas programadas
+- Verificación automatizada: estilo, análisis estático, pruebas con cobertura y auditoría de dependencias
+- Documentación de requisitos, arquitectura y criterios de aceptación
+ 
+`Laravel 13` `PHP 8.4` `PostgreSQL 16` `Docker`
+ 
+### [Monitoreo y control ambiental IoT](https://github.com/Luis1010-04/servicio_social)
+Plataforma web para centralizar y analizar telemetría de sensores y enviar comandos a actuadores.
+ 
+- Persistencia dual: MySQL para datos relacionales e InfluxDB para series temporales
+- Comunicación bidireccional por MQTT
+- Autenticación y roles de usuario
+ 
+`Laravel 12` `MySQL` `InfluxDB` `MQTT` `Docker`
+ 
+### [EGEL Quest](https://github.com/Luis1010-04/App_Egel)
+App móvil de microaprendizaje para preparar el examen EGEL, con flujos para estudiante y maestro.
+ 
+- Gamificación gestionada desde el servidor: vidas, monedas, experiencia, tienda y logros
+- Panel para maestros: grupos con código de acceso, métricas y banco de preguntas
+- Autenticación con JWT y API documentada con Swagger / OpenAPI
+ 
+`Flutter` `Riverpod` `Node.js` `MongoDB`
+ 
+---
+ 
+## <img src="https://api.iconify.design/octicon/tools-24.svg?color=%232f81f7" width="22" height="22" alt=""> Stack
+ 
+#### Lenguajes
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+ 
+#### Backend
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-0052CC?style=for-the-badge&logo=postman&logoColor=white)
-
-#### 🤖 Inteligencia Artificial (IA)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=keras&logoColor=white)
-![OpenWebUI](https://img.shields.io/badge/OpenWebUI-4E46E5?style=for-the-badge&logo=openai&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=tensorflow&logoColor=white)
-
+ 
+#### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+ 
+#### Móvil
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+ 
+#### Bases de datos
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
+ 
+#### IoT
+![MQTT](https://img.shields.io/badge/MQTT-3C525C?style=for-the-badge&logo=mqtt&logoColor=white)
+![Mosquitto](https://img.shields.io/badge/Mosquitto-3C5280?style=for-the-badge&logo=eclipsemosquitto&logoColor=white)
+ 
+#### DevOps y herramientas
+![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-FF6C37?style=for-the-badge&logo=n8n&logoColor=white)
+ 
+También integro APIs de modelos de lenguaje (LLM).
+ 
 ---
-
-## 📊 Profile Statistics
-
- <div align="center">
-   <img src="https://github-readme-stats.vercel.app/api?username=Luis1010-04&theme=algolia&show_icons=true&count_private=true&bg_color=1e2b3c&border_color=B2E0FF&icon_color=95ccff&border_radius=20&include_all_commits=true&rank_icon=percentile" />
- </div>
-<br>
  
- ### 💳 Github Profile Summary Card
+## <img src="https://api.iconify.design/octicon/mortar-board-24.svg?color=%232f81f7" width="22" height="22" alt=""> Formación
  
- <div align="center">
-   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Luis1010-04&theme=github_dark" />
- </div>
-<br>
+- Ingeniería en Sistemas Computacionales, Instituto Tecnológico Superior de Huichapan (2022 – 2026)
+- [10 insignias de Google Cloud Skills Boost](https://www.skills.google/public_profiles/e8d51bc8-942f-4361-a522-b2978834783a)
  
- ### ⏱ Streak Stats
- 
- <div align="center">
-   <a href="https://git.io/streak-stats"><img src="http://github-readme-streak-stats.herokuapp.com?user=Luis1010-04&theme=dracula&background=1E2B3C&border=B2E0FF&stroke=000439&ring=95CCFF&fire=95CCFF&currStreakNum=95CCFF&sideNums=95CCFF&currStreakLabel=95CCFF&sideLabels=95CCFF&dates=FFFFFF" /></a>
- </div>
-<br>
- 
- ### 📈 Activity Graph
- 
- <div align="center">
-   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Luis1010-04&theme=react-dark" />
- </div>
-<br>
-
-
-
 ---
-
-### 🔗 &nbsp;Contact Me
-
+ 
+## <img src="https://api.iconify.design/octicon/graph-24.svg?color=%232f81f7" width="22" height="22" alt=""> Actividad en GitHub
+ 
 <div align="center">
-<a href="mailto:luisgonzalezy7@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/luisglez101004"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://wa.me/527721280204"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Luis1010-04&theme=github_dark" alt="Resumen de actividad" />
 </div>
-
-<h5 align="center">سبحَانَكَ اللَّهُمَّ وَbِحَمْدِكَ، أَشْهَدُ أَنْ لا إِلهَ إِلأَ انْتَ أَسْتَغْفِرُكَ وَأَتْوبُ إِلَيْكَ</h5>
-
+ 
 ---
-
-<h6 align="center">👇🏻 Here is a list of the Open Source projects I work on: 👇🏻</h6>
-
-------
-
-Credit: [Abdalrahman-Alhamod](https://github.com/Abdalrahman-Alhamod)
-
-Last Edited on: 30/05/2026
+ 
+## <img src="https://api.iconify.design/octicon/link-24.svg?color=%232f81f7" width="22" height="22" alt=""> Contacto
+ 
+<a href="mailto:luisgonzalezy7@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/luisglez101004"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+ 
+<sub>Plantilla original: <a href="https://github.com/Abdalrahman-Alhamod">Abdalrahman-Alhamod</a></sub>
+ 
